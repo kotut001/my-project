@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f7ff;
+  color: #2b2b2b;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ebe9ff;
+  padding: 15px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2e1a78;
+  background-color: #c8c3ff;
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.buy-btn {
+  background-color: #4a2bf4;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a093f;
+}
+
+.hero-text h3 {
+  color: #4a2bf4;
+  margin-top: 10px;
+}
+
+.hero-text p {
+  line-height: 1.6;
+  color: #555;
+  margin-top: 15px;
+}
+
+.event-info p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.register-btn {
+  background-color: #4a2bf4;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.schedule-btn {
+  border: 2px solid #4a2bf4;
+  background: transparent;
+  color: #4a2bf4;
+  padding: 10px 23px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Image and tags */
+.hero-image {
+  position: relative;
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.image-tags {
+  position: absolute;
+  right: 15px;
+  top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tag {
+  background-color: #fff;
+  color: #2b2b2b;
+  border-radius: 25px;
+  padding: 10px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-weight: 500;
+}

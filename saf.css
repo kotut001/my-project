@@ -1,0 +1,33 @@
+ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: green;
+  overflow: hidden;
+}
+li{
+  float: left;
+}
+li a{
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+li a:hover{
+  background-color: black;
+}
+.cars{
+  background-color: brown;
+  padding: 20px;
+  margin: 20px;
+  font-family: "Roboto Light",sans-serif,"Droid Sans Mono","Fira Code";
+  border: 2px dotted;
+  text-align: center;
+  color: white;
+}
+.fruits{
+  background-color: blue;
+}
